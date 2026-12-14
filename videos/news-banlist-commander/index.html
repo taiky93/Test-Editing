@@ -57,10 +57,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="96.6" data-width="1080" data-height="1920">
-      <audio id="voice" src="audio/voiceover.mp3" data-start="0" data-duration="95.53" data-track-index="3"></audio>
-      <audio id="bed" src="audio/bed.wav" data-start="0" data-duration="96.6" data-volume="0.28" data-track-index="4"></audio>
-      <div id="stage" class="clip" data-start="0" data-duration="96.6" data-track-index="0">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="85.4" data-width="1080" data-height="1920">
+      <audio id="voice" src="audio/voiceover.mp3" data-start="0" data-duration="84.43" data-track-index="3"></audio>
+      <audio id="bed" src="audio/bed.wav" data-start="0" data-duration="85.4" data-volume="0.28" data-track-index="4"></audio>
+      <div id="stage" class="clip" data-start="0" data-duration="85.4" data-track-index="0">
         <div id="dots"></div>
         <div id="halo"></div>
         <div id="scenes"></div>
@@ -81,6 +81,7 @@
         single: () => [[190, 150, 700, 0]],
         pair: () => [[55, 330, 470, -3], [555, 330, 470, 3]],
         fan: () => [[85, 300, 410, -12], [335, 230, 410, 0], [585, 300, 410, 12]],
+        quad: () => [[195, 175, 330, -2], [555, 175, 330, 2], [195, 650, 330, 2], [555, 650, 330, -2]],
         grid: (n) => Array.from({ length: n }, (_, i) => [179 + (i % 3) * 246, 160 + Math.floor(i / 3) * 335, 230, 0]),
       };
       const scenesEl = document.getElementById("scenes");
@@ -101,7 +102,7 @@
         if (s.tags.length) {
           const tags = document.createElement("div");
           tags.className = "tags" + (s.layout === "pair" && s.tags.length === 2 ? " pair-tags" : "");
-          if (s.layout === "grid") tags.style.top = "1160px";
+          if (s.layout === "grid" || s.layout === "quad") tags.style.top = "1160px";
           tags.id = `sc-${si}-tags`;
           s.tags.forEach((t) => { const d = document.createElement("div"); d.className = "tag"; d.textContent = t; tags.appendChild(d); });
           el.appendChild(tags);

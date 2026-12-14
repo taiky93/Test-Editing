@@ -1,0 +1,23 @@
+{
+ "duration": 85.4,
+ "foci": [
+  {"t": 0.0, "layout": "single", "cards": ["griselbrand"], "tags": ["DÉBANNI EN COMMANDER"]},
+  {"t": 5.76, "layout": "pair", "cards": ["griselbrand", "primordial"], "tags": ["BANNI EN 2012", "BANNI EN 2014"]},
+  {"t": 14.5, "layout": "pair", "cards": ["griselbrand", "primordial"], "tags": ["GAME CHANGER", "GAME CHANGER"]},
+  {"t": 18.1, "layout": "grid", "cards": ["entomb", "consultation", "pact", "kitten", "drain", "opal", "amber", "caverns"], "tags": ["+ 8 GAME CHANGERS"]},
+  {"t": 20.3, "layout": "single", "cards": ["entomb"], "tags": ["ENSEVELISSEMENT"]},
+  {"t": 21.42, "layout": "single", "cards": ["consultation"], "tags": ["CONSULTATION DÉMONIAQUE"]},
+  {"t": 23.0, "layout": "single", "cards": ["pact"], "tags": ["PACTE SOUILLÉ"]},
+  {"t": 24.2, "layout": "single", "cards": ["kitten"], "tags": ["CHATON ÉCLIPSANT"]},
+  {"t": 26.0, "layout": "single", "cards": ["drain"], "tags": ["DRAIN DE MANA"]},
+  {"t": 27.6, "layout": "fan", "cards": ["opal", "amber", "caverns"], "tags": ["ACCÉLÉRATEURS DE MANA"]},
+  {"t": 34.0, "layout": "quad", "cards": ["biorhythm", "coalition", "sphinx", "mirror"], "tags": ["RETIRÉES DES GAME CHANGERS"]},
+  {"t": 41.7, "layout": "single", "cards": ["rhystic"], "tags": ["PAS BANNIE"]},
+  {"t": 50.0, "layout": "single", "cards": ["lotus"], "tags": ["RESTE BANNI · OCT. 2027"]},
+  {"t": 57.0, "layout": "single", "cards": ["dack"], "tags": ["SURVEILLÉ"]},
+  {"t": 63.2, "layout": "fan", "cards": ["opal", "amber", "caverns"], "tags": ["BRACKET 3 · SANS FAST MANA"]},
+  {"t": 71.1, "layout": "grid", "cards": ["griselbrand", "entomb", "consultation", "pact", "kitten", "drain", "opal", "amber", "caverns"], "tags": ["BRACKET 4 · 6 GAME CHANGERS"]},
+  {"t": 77.4, "layout": "grid", "cards": ["griselbrand", "entomb", "consultation", "pact", "kitten", "drain", "opal", "amber", "caverns"], "tags": ["BRACKET 5 · AUCUNE LIMITE"]},
+  {"t": 80.5, "layout": "fan", "cards": ["primordial", "griselbrand", "rhystic"], "tags": []}
+ ]
+}
