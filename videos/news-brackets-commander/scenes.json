@@ -1,0 +1,24 @@
+{
+ "duration": 69.3,
+ "foci": [
+  {"t": 0.0, "layout": "fan", "cards": ["vault", "solring", "oracle"], "tags": ["NOUVEAUX BRACKETS"]},
+  {"t": 4.35, "layout": "quad", "cards": ["vault", "monolith", "tomb", "chrome"], "tags": ["FAST MANA PERMANENT"]},
+  {"t": 7.0, "layout": "single", "cards": ["vault"], "tags": ["ARCHE DE MANA"]},
+  {"t": 8.8, "layout": "single", "cards": ["monolith"], "tags": ["MONOLITHE SINISTRE"]},
+  {"t": 10.31, "layout": "single", "cards": ["tomb"], "tags": ["ANCIENNE TOMBE"]},
+  {"t": 11.42, "layout": "single", "cards": ["chrome"], "tags": ["MOX DE CHROME"]},
+  {"t": 12.25, "layout": "quad", "cards": ["vault", "monolith", "tomb", "chrome"], "tags": ["INTERDITS EN BRACKET 1 À 3"]},
+  {"t": 15.05, "layout": "single", "cards": ["solring"], "tags": ["AUTORISÉ PARTOUT"]},
+  {"t": 21.75, "layout": "grid", "cards": ["solring", "timewarp", "consultation", "oracle", "chrome", "cradle", "vault", "griselbrand", "primordial"], "tags": ["NOUVEAUX NOMS"]},
+  {"t": 31.75, "layout": "pair", "cards": ["oracle", "consultation"], "tags": ["BRACKET 3 · 3 GAME CHANGERS MAX"]},
+  {"t": 36.34, "layout": "pair", "cards": ["oracle", "consultation"], "tags": ["COMBO À 2 CARTES INTERDIT"]},
+  {"t": 37.85, "layout": "single", "cards": ["armageddon"], "tags": ["DESTRUCTION MASSIVE DE TERRAINS"]},
+  {"t": 39.8, "layout": "single", "cards": ["timewarp"], "tags": ["1 TOUR SUPPLÉMENTAIRE MAX"]},
+  {"t": 41.95, "layout": "fan", "cards": ["kitten", "timewarp", "oracle"], "tags": ["BRACKET 4 · HIGH-POWER"]},
+  {"t": 45.0, "layout": "quad", "cards": ["vault", "cradle", "opal", "amber"], "tags": ["6 GAME CHANGERS · 3 FAST MANA"]},
+  {"t": 48.75, "layout": "single", "cards": ["armageddon"], "tags": ["TOUJOURS INTERDIT"]},
+  {"t": 51.95, "layout": "grid", "cards": ["vault", "monolith", "tomb", "chrome", "cradle", "opal", "amber", "oracle", "consultation"], "tags": ["BRACKET 5 · AUCUNE RESTRICTION"]},
+  {"t": 58.25, "layout": "pair", "cards": ["griselbrand", "primordial"], "tags": ["DÉBANNI", "DÉBANNI"]},
+  {"t": 64.54, "layout": "fan", "cards": ["primordial", "solring", "griselbrand"], "tags": []}
+ ]
+}
